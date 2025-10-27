@@ -1,1 +1,1 @@
-# Graficaci-n-2D-y-3D
+# Graficacion-2D-y-3D
