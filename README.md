@@ -70,11 +70,17 @@ El archivo generado se guardará como `output/torus_3d.png`.
 * El algoritmo interpola linealmente entre puntos hasta obtener un punto sobre la curva para cada valor de t.
 * El resultado es una curva suave que depende de los puntos de control.
 
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/00081e31-2304-4833-a4bc-b99297f8fd97" />
+
+
 ### Superficie Toro 3D
 
 * Define una superficie paramétrica en función de dos variables: u y v.
 * La ecuación del toro se basa en un radio mayor (R) y un radio menor (r).
 * Los puntos generados se proyectan en un sistema tridimensional con ejes X, Y y Z.
+
+<img width="1050" height="750" alt="image" src="https://github.com/user-attachments/assets/ef105df0-ee99-4df5-b71c-953fc7ea75f6" />
+
 
 ---
 
